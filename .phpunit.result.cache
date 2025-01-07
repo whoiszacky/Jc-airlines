@@ -1,0 +1,1 @@
+{"version":1,"defects":{"BookingTest::testCreateBooking":8,"BookingTest::testRetrieveBooking":8,"BookingTest::testHandleError":8},"times":{"BookingTest::testCreateBooking":0.02,"BookingTest::testRetrieveBooking":0,"BookingTest::testHandleError":0,"ExampleTest::testHelloWorld":0.001}}
